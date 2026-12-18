@@ -27,7 +27,7 @@ During the hackathon, I contributed to the development and experimentation of:
 - USGS geology overlays
 - Interactive elevation layer controls
 - Dashboard development
-- Experimental mission resource forecasting and safety warnings
+- Experimental mission resource forecasting and safety warnings...
 
 [View my development branch](https://github.com/codebaser24/nasaprojecttestapp/tree/kesara)
 
